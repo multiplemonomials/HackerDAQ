@@ -1759,7 +1759,7 @@
 			(uuid "a0c55822-89c7-4a34-92c1-2c6293163706")
 		)
 		(instances
-			(project "HackerDAQ Voltage Card"
+			(project "HackerDAQ Digital IO Card"
 				(path "/af2d881c-6553-449d-9093-6deb41497bdc/fd74a83f-66e8-460e-b889-0885a11eca86"
 					(reference "#FLG01")
 					(unit 1)
@@ -1837,7 +1837,7 @@
 			(uuid "4560f3d2-1910-469a-a672-b53b67428d3d")
 		)
 		(instances
-			(project "HackerDAQ Voltage Card"
+			(project "HackerDAQ Digital IO Card"
 				(path "/af2d881c-6553-449d-9093-6deb41497bdc/fd74a83f-66e8-460e-b889-0885a11eca86"
 					(reference "#PWR033")
 					(unit 1)
@@ -1914,7 +1914,7 @@
 			(uuid "fdf56ae4-0bd2-4c92-86c0-5507ee6bd95c")
 		)
 		(instances
-			(project "HackerDAQ Voltage Card"
+			(project "HackerDAQ Digital IO Card"
 				(path "/af2d881c-6553-449d-9093-6deb41497bdc/fd74a83f-66e8-460e-b889-0885a11eca86"
 					(reference "#FLG09")
 					(unit 1)
@@ -2071,7 +2071,7 @@
 			(uuid "09c6a347-893b-4455-9f76-4205df852ac5")
 		)
 		(instances
-			(project "HackerDAQ Voltage Card"
+			(project "HackerDAQ Digital IO Card"
 				(path "/af2d881c-6553-449d-9093-6deb41497bdc/fd74a83f-66e8-460e-b889-0885a11eca86"
 					(reference "J6")
 					(unit 1)
@@ -2148,7 +2148,7 @@
 			(uuid "fe3c3f93-016e-41a9-9515-a60eba18672a")
 		)
 		(instances
-			(project "HackerDAQ Voltage Card"
+			(project "HackerDAQ Digital IO Card"
 				(path "/af2d881c-6553-449d-9093-6deb41497bdc/fd74a83f-66e8-460e-b889-0885a11eca86"
 					(reference "#FLG07")
 					(unit 1)
@@ -2225,7 +2225,7 @@
 			(uuid "cd53b9ad-8ade-4c9d-abab-ec77f7d2dc3f")
 		)
 		(instances
-			(project "HackerDAQ Voltage Card"
+			(project "HackerDAQ Digital IO Card"
 				(path "/af2d881c-6553-449d-9093-6deb41497bdc/fd74a83f-66e8-460e-b889-0885a11eca86"
 					(reference "#FLG08")
 					(unit 1)
