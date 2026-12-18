@@ -83,6 +83,17 @@
 					)
 				)
 			)
+			(property "Supplier" "Digi-Key"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "LED diode"
 				(at 0 0 0)
 				(show_name no)
@@ -278,6 +289,17 @@
 			)
 			(property "SKU" "754-1537-1-ND"
 				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Supplier" "Digi-Key"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -3387,7 +3409,7 @@
 					)
 				)
 			)
-			(property "Supplier Part Number" "3221-10-0300-00-TR"
+			(property "SKU" "3221-10-0300-00-TR"
 				(at -13.462 14.732 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -29278,6 +29300,17 @@
 				)
 			)
 		)
+		(property "SKU" "3221-10-0300-00-TR"
+			(at 41.148 243.078 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "0fd3eb76-c190-4920-981e-81d0dc58cff6")
 		)
@@ -29928,6 +29961,17 @@
 		)
 		(property "SKU" "754-1533-1-ND"
 			(at 293.37 477.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "Digi-Key"
+			(at 293.37 488.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -32715,7 +32759,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
@@ -32852,6 +32896,28 @@
 		)
 		(property "Description" "MCU ARM Cortex-M33 Dual Core, 150MHz, 512kiB RAM, 2MiB Flash"
 			(at 122.682 151.638 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "Digi-Key"
+			(at 120.65 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SKU" "568-MCXN547VKLT-ND"
+			(at 120.65 44.45 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35436,6 +35502,17 @@
 				)
 			)
 		)
+		(property "LibRef" "RC0603FR-072K2L"
+			(at 260.35 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "a42af32e-4e76-402a-b666-8d4ab0837bf4")
 		)
@@ -35518,6 +35595,17 @@
 		)
 		(property "SKU" "754-1537-1-ND"
 			(at 293.37 481.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "Digi-Key"
+			(at 293.37 492.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -35923,6 +36011,17 @@
 			)
 		)
 		(property "KiLib_Generator" "Digi-Key"
+			(at 106.68 189.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LibRef" "RC0603FR-072K2L"
 			(at 106.68 189.23 0)
 			(hide yes)
 			(show_name no)

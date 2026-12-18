@@ -6635,6 +6635,17 @@
 				)
 			)
 		)
+		(property "LibRef" "ERJ-3EKF33R0V"
+			(at 114.3 109.22 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9d0f21ae-91c0-4d43-8ff2-dd27c33a608d")
 		)

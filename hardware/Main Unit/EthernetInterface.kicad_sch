@@ -5477,6 +5477,17 @@
 				)
 			)
 		)
+		(property "LibRef" "ERJ-3EKF33R0V"
+			(at 81.28 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c10fe899-8a65-4ef3-9b57-7ea9c97fd9e5")
 		)
@@ -7405,6 +7416,17 @@
 				)
 			)
 		)
+		(property "LibRef" "ERJ-3EKF33R0V"
+			(at 81.28 74.93 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "96fd2b29-9400-443a-8d48-13f09524a1d3")
 		)
@@ -7522,6 +7544,17 @@
 		)
 		(property "KiLib_Generator" "Digi-Key"
 			(at 72.39 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LibRef" "ERJ-3EKF33R0V"
+			(at 72.39 80.01 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8006,6 +8039,17 @@
 		)
 		(property "KiLib_Generator" "Digi-Key"
 			(at 72.39 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LibRef" "ERJ-3EKF33R0V"
+			(at 72.39 72.39 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8690,7 +8734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Project Library:RJ45_HALO_HFJ11-x2450E-LxxRL_Horizontal-Fixed3DModel"
+		(property "Footprint" "Connector_RJ:RJ45_HALO_HFJ11-x2450E-LxxRL_Horizontal"
 			(at 210.82 56.515 0)
 			(hide yes)
 			(show_name no)

@@ -692,6 +692,12 @@
           "label": "Supplier Part Number",
           "name": "Supplier Part Number",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "KiLib_Generator",
+          "name": "KiLib_Generator",
+          "show": false
         }
       ],
       "filter_string": "",

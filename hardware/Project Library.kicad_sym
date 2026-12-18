@@ -76,7 +76,7 @@
 				)
 			)
 		)
-		(property "Supplier Part Number" "3221-10-0300-00-TR"
+		(property "SKU" "3221-10-0300-00-TR"
 			(at -13.462 14.732 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4253,6 +4253,28 @@
 		)
 		(property "Description" "MCU ARM Cortex-M33 Dual Core, 150MHz, 512kiB RAM, 2MiB Flash"
 			(at -0.762 -128.27 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Supplier" "Digi-Key"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "SKU" "568-MCXN547VKLT-ND"
+			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
