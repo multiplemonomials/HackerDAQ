@@ -3503,16 +3503,16 @@
 		(uuid "5e7b4b1d-9d4a-45b3-b698-5c799d840219")
 	)
 	(junction
-		(at 92.71 48.26)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8279a7b9-947a-4ad6-be0a-3b8421a48007")
-	)
-	(junction
 		(at 220.98 90.17)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "90ed599b-3889-41a9-9a25-d18dba3c3be9")
+	)
+	(junction
+		(at 93.98 48.26)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "98000659-7de5-4a2f-a6c1-7c5b3d977559")
 	)
 	(junction
 		(at 158.75 72.39)
@@ -3569,10 +3569,6 @@
 	(no_connect
 		(at 93.98 100.33)
 		(uuid "5daf17e3-721b-4085-b31d-af77becf8411")
-	)
-	(no_connect
-		(at 93.98 77.47)
-		(uuid "a4b597e6-f146-4db9-ac5f-d799538a5b04")
 	)
 	(bus_entry
 		(at 40.64 85.09)
@@ -3804,7 +3800,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 48.26) (xy 92.71 48.26)
+			(xy 96.52 48.26) (xy 93.98 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3821,6 +3817,16 @@
 			(type default)
 		)
 		(uuid "0e77cf9a-3088-46cb-90bb-2d69c646cd9c")
+	)
+	(wire
+		(pts
+			(xy 88.9 77.47) (xy 93.98 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e94d0cc-4569-45b5-b47b-e99c51b4a3fb")
 	)
 	(wire
 		(pts
@@ -3884,7 +3890,7 @@
 	)
 	(wire
 		(pts
-			(xy 91.44 48.26) (xy 91.44 49.53)
+			(xy 93.98 48.26) (xy 93.98 49.53)
 		)
 		(stroke
 			(width 0)
@@ -4424,7 +4430,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 48.26) (xy 91.44 48.26)
+			(xy 93.98 48.26) (xy 92.71 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4894,6 +4900,16 @@
 	)
 	(wire
 		(pts
+			(xy 88.9 77.47) (xy 88.9 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e5f92fc5-7cf0-43ec-8ae9-f78967b011ab")
+	)
+	(wire
+		(pts
 			(xy 149.86 52.07) (xy 114.3 52.07)
 		)
 		(stroke
@@ -5121,16 +5137,6 @@
 			(justify left bottom)
 		)
 		(uuid "9afa2a9e-4298-4d8c-af3f-de30646cb935")
-	)
-	(label "+3.3V"
-		(at 93.98 77.47 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "abaab30d-ac39-4649-85ef-9d16e57db4cf")
 	)
 	(label "ETH_RMII.TXD1"
 		(at 50.8 64.77 0)
@@ -6614,7 +6620,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 91.44 49.53 0)
+		(at 93.98 49.53 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6624,7 +6630,7 @@
 		(dnp no)
 		(uuid "67893286-9db3-425e-90a4-f6b98e2cee45")
 		(property "Reference" "#PWR088"
-			(at 91.44 55.88 0)
+			(at 93.98 55.88 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6635,7 +6641,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 91.186 53.848 0)
+			(at 93.726 53.848 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6645,7 +6651,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 91.44 49.53 0)
+			(at 93.98 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6656,7 +6662,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 91.44 49.53 0)
+			(at 93.98 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6667,7 +6673,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 91.44 49.53 0)
+			(at 93.98 49.53 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8985,6 +8991,83 @@
 			(project "HackerDAQ Main Unit"
 				(path "/7d91f165-331a-4c48-9d02-ee2a0aa7e94a/f20a5acb-4894-4073-8c07-952a30c65f74"
 					(reference "#PWR0111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+8V")
+		(at 88.9 54.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "f32641f9-8810-410f-9cdf-776c69e24570")
+		(property "Reference" "#PWR0168"
+			(at 88.9 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3.3V"
+			(at 85.09 53.848 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 88.9 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 88.9 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+8V\""
+			(at 88.9 54.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "733d1108-41bf-4ee7-ab9a-1096523e2bb9")
+		)
+		(instances
+			(project "HackerDAQ Main Unit"
+				(path "/7d91f165-331a-4c48-9d02-ee2a0aa7e94a/f20a5acb-4894-4073-8c07-952a30c65f74"
+					(reference "#PWR0168")
 					(unit 1)
 				)
 			)
