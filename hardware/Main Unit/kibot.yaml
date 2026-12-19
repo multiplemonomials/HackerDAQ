@@ -32,4 +32,4 @@ import:
   - file: ../kibot/plot.kibot.yml
 # cad
   - file: ../kibot/boardview.kibot.yml
-  - file: ../kibot/step.kibot.yml
+#  - file: ../kibot/step.kibot.yml
